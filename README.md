@@ -23,3 +23,9 @@ PyYAML==6.0.1
 matplotlib==3.8.2
 joblib==1.3.2
 ```
+
+## Run
+
+```bash
+python train.py
+```
